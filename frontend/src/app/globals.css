@@ -1,0 +1,177 @@
+
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* ========================================
+   MB DESIGN STUDIO - BRAND THEME
+======================================== */
+
+:root {
+  --background: #F7F4EF;
+  --foreground: #282522;
+
+  --ivory: #F7F4EF;
+  --sand: #E8DED0;
+  --taupe: #B5A28E;
+  --walnut: #70513F;
+  --charcoal: #282522;
+  --gold: #C5A46D;
+
+  --white: #FFFFFF;
+  --border: #E5DED5;
+}
+
+/* Tailwind CSS theme variables */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-ivory: var(--ivory);
+  --color-sand: var(--sand);
+  --color-taupe: var(--taupe);
+  --color-walnut: var(--walnut);
+  --color-charcoal: var(--charcoal);
+  --color-gold: var(--gold);
+
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+}
+
+/* ========================================
+   GLOBAL RESET AND BASE STYLES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   REUSABLE DESIGN CLASSES
+======================================== */
+
+.container-main {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 5%;
+}
+
+.section-padding {
+  padding-block: 80px;
+}
+
+.section-heading {
+  color: var(--walnut);
+  font-family: var(--font-heading), serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.text-muted {
+  color: #77716A;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  background: var(--walnut);
+  color: var(--white);
+  border: 1px solid var(--walnut);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--charcoal);
+  border-color: var(--charcoal);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  color: var(--walnut);
+  border: 1px solid var(--walnut);
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--walnut);
+  color: var(--white);
+}
+
+/* ========================================
+   SELECTION AND SCROLLBAR
+======================================== */
+
+::selection {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--taupe);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--walnut);
+}
+
+/* ========================================
+   RESPONSIVE SPACING
+======================================== */
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-block: 50px;
+  }
+
+  .container-main {
+    padding-inline: 20px;
+  }
+}
