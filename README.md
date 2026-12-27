@@ -4,11 +4,11 @@
 
 Welcome to the official repository of **MG Design Studio**, an interior design and architecture company focused on creating elegant, functional, and inspiring spaces.
 
-This project represents the digital presence of MB Design Studio, showcasing its design expertise, architectural projects, interior solutions, and curated furniture and home décor collections.
+This project represents the digital presence of MG Design Studio, showcasing its design expertise, architectural projects, interior solutions, and curated furniture and home décor collections.
 
 ## About MG Design Studio
 
-MB Design Studio brings creativity, functionality, and aesthetics together to transform ordinary spaces into extraordinary experiences.
+MG Design Studio brings creativity, functionality, and aesthetics together to transform ordinary spaces into extraordinary experiences.
 
 From contemporary interiors to timeless architectural concepts, the studio focuses on delivering thoughtfully designed spaces that reflect individual lifestyles and preferences.
 
@@ -110,7 +110,7 @@ http://localhost:3000
 
 ## License
 
-This project is developed for **MB Design Studio**. All rights reserved.
+This project is developed for **MG Design Studio**. All rights reserved.
 
 ---
 
