@@ -1,12 +1,12 @@
-# MB Design Studio
+# MG Design Studio
 
 **Designing Spaces. Defining Lifestyles.**
 
-Welcome to the official repository of **MB Design Studio**, an interior design and architecture company focused on creating elegant, functional, and inspiring spaces.
+Welcome to the official repository of **MG Design Studio**, an interior design and architecture company focused on creating elegant, functional, and inspiring spaces.
 
 This project represents the digital presence of MB Design Studio, showcasing its design expertise, architectural projects, interior solutions, and curated furniture and home décor collections.
 
-## About MB Design Studio
+## About MG Design Studio
 
 MB Design Studio brings creativity, functionality, and aesthetics together to transform ordinary spaces into extraordinary experiences.
 
@@ -54,7 +54,7 @@ The project technology stack will be documented here as development progresses.
 ## Project Structure
 
 ```text
-mb-design-studio/
+mg-design-studio/
 ├── public/
 │   ├── images/
 │   ├── videos/
@@ -79,7 +79,7 @@ git clone <repository-url>
 ### 2. Navigate to the Project
 
 ```bash
-cd mb-design-studio
+cd mg-design-studio
 ```
 
 ### 3. Install Dependencies
@@ -102,7 +102,7 @@ http://localhost:3000
 
 ## Project Goals
 
-- Establish a premium digital identity for MB Design Studio.
+- Establish a premium digital identity for MG Design Studio.
 - Showcase interior design and architectural expertise.
 - Present furniture and home décor collections.
 - Deliver a seamless and responsive browsing experience.
