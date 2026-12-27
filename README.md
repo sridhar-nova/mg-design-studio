@@ -114,5 +114,5 @@ This project is developed for **MG Design Studio**. All rights reserved.
 
 ---
 
-**MB Design Studio**  
+**MG Design Studio**  
 *Where Design Meets Lifestyle.*
