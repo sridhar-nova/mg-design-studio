@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 import { Button } from "@heroui/react";
 
 export default function Home() {
@@ -52,6 +53,18 @@ export default function Home() {
           PREMIUM FURNITURE • INTERIOR DESIGN • LIFESTYLE
         </p>
       </section>
+=======
+import HeroSection from "@/components/home/hero-section";
+import BrandIntroduction from "@/components/home/brand-introduction";
+import CategorySection from "@/components/home/category-section";
+
+export default function HomePage() {
+  return (
+    <main>
+      <HeroSection />
+      <BrandIntroduction />
+      <CategorySection />
+>>>>>>> 76825e9 (Frontend Home Page Section 3)
     </main>
   );
 }

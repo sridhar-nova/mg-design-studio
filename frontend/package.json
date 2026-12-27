@@ -10,9 +10,15 @@
   },
   "dependencies": {
     "@heroui/react": "^3.2.9",
+<<<<<<< HEAD
     "@heroui/styles": "^3.2.9",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.94.0",
+=======
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+>>>>>>> 76825e9 (Frontend Home Page Section 3)
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -23,6 +29,10 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+<<<<<<< HEAD
+=======
+    "babel-plugin-react-compiler": "1.0.0",
+>>>>>>> 76825e9 (Frontend Home Page Section 3)
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
